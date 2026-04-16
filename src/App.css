@@ -1,0 +1,84 @@
+.header{
+  padding: 15px;
+  border-bottom: 1px solid #e0e0e0; 
+  margin-bottom: 2%;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+}
+.header h2 {
+  font-weight: bold; 
+}
+
+.bodypart{
+display:block;
+padding-left: 5%;
+padding-right: 5%;
+}
+.sectiontitleroot{
+  display:block;
+  justify-content: center;
+  margin-bottom: 3%;
+}
+.sectiontitle{
+  flex:none;
+  display:flex;
+  justify-content: flex-start;
+  height: 70%;
+}
+
+.line {
+  height: 1px;
+  background-color: #d6d6d6;
+}
+
+.container{
+display: grid;
+grid-template-columns: 1fr 1fr 1fr;
+gap:2em;
+}
+.square{
+display: block;
+box-sizing: border-box;
+text-align: start;
+}
+
+.img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.sen1 {
+padding-top: 3%;
+font-size: 0.7em; 
+font-weight: bold;
+color:black;
+}
+.sen2 {
+font-size: 1.1em; 
+font-weight: bold;
+color:black;
+}
+.sen3 {
+font-size: 0.7em;
+color:black;
+}
+
+.ig-link {
+  color: inherit;           /* 保持原本顏色 */
+  text-decoration: none;    /* 移除底線 */
+  font-weight: inherit;     /* 保持原本粗細 */
+}
+
+.ig-link:visited {
+  color: inherit;           /* 點過也不變色 */
+}
+
+.ig-link:hover {
+  color: inherit;           /* 滑過也不變色 */
+  text-decoration: none;    /* 滑過也不出現底線 */
+}
+
+.footer{
+height: 2em;
+}
+ 
+
